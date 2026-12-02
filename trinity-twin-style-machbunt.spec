@@ -17,10 +17,10 @@
 
 Name:		trinity-%{tde_pkg}
 Version:	14.1.6
-Release:	1
+Release:	2
 Summary:	TDE window decoration from SUSE 9.1/9.2
 Group:		Applications/Utilities
-URL:		http://www.trinitydesktop.org/
+URL:		https://www.trinitydesktop.org/
 
 License:	GPLv2+
 
